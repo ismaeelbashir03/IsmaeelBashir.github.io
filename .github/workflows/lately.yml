@@ -1,0 +1,26 @@
+name: Update Lately list
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: lately
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/update_lately.py
+      - name: Commit and rebuild the site if the list changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git diff --quiet index.html && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update Lately list from the Expanse blog" index.html
+          git push
+          # pushes made with the workflow token don't rebuild Pages by themselves
+          gh api -X POST "repos/${{ github.repository }}/pages/builds"

@@ -1,77 +1,82 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>Ismaeel Bashir</title>
-        <style>
-            button {
-                font-size: 12px;
-            }
-        </style>
-    </head>
-    <body>
-        <header>
-            <h1><b>Ismaeel Bashir</b></h1>
-        </header>
-        <section>
-            <h2>Bio</h2>
-            <p>Co-founder of <a href="https://expanse.org.uk">Expanse</a> where im building intelligent infrastructure for HPC.</p>
-            <p>Final year student at the University of Edinburgh studying an undergraduate Masters in Informatics.</p>
-            <p>Expected First class Honors (86%)</p>
-        </section>
-        <section>
-            <h2>About Me</h2>
-            <p>
-                I work on ML for HPC, and systems that make large scale compute less painful to use and alot faster. I have experience with Go, C++, Java, Python and C.
-            </p>
-            <p>
-                I don't like web development; as you can probably tell from this website :) I make other things on my <a href="https://www.github.com/ismaeelbashir03">Github</a> and write occasionally[...]
-            </p>
-        </section>
-        <section>
-            <h2>Links</h2>
-            <ul>
-                <li><a href="cv.pdf" download>CV</a></li>
-                <li><a href="https://expanse.org.uk">Expanse</a></li>
-                <li><a href="https://www.linkedin.com/in/ismaeel-bashir">LinkedIn</a></li>
-                <li><a href="https://www.github.com/ismaeelbashir03">Github</a></li>
-            </ul>
-        </section>
-        <section>
-            <h2>Contact</h2>
-            <p>Email me: <span id="email"></span></p>
-            <button onclick="sendEmail()">Email me</button>
-            <p>For anything Expanse related, please contact me at: <span id="expanse-email"></span></p>
-        </section>
-        <footer>
-            <p>&copy; 2026 Ismaeel Bashir</p>
-        </footer>
-        <script>
-            // JavaScript to obfuscate email
-            document.addEventListener('DOMContentLoaded', function() {
-                var user = 'ismaeelbashir2003';
-                var domain = 'gmail.com';
-                var email = user + '@' + domain;
-                var emailLink = '<a href="mailto:' + email + '">' + email + '</a>';
-                document.getElementById('email').innerHTML = emailLink;
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ismaeel Bashir</title>
+<style>
+  button { font-size: 12px; }
+</style>
+</head>
+<body>
+<header><h1>Ismaeel Bashir</h1></header>
 
-                var expanseUser = 'ismaeel';
-                var expanseDomain = 'expanse.org.uk';
-                var expanseEmail = expanseUser + '@' + expanseDomain;
-                var expanseLink = '<a href="mailto:' + expanseEmail + '">' + expanseEmail + '</a>';
-                document.getElementById('expanse-email').innerHTML = expanseLink;
-            });
-            function sendEmail() {
-                var user = 'ismaeelbashir2003';
-                var domain = 'gmail.com';
-                var email = user + '@' + domain;
+<section>
+  <h2>Bio</h2>
+  <p>I'm Ismaeel, a co founder and CEO of <a href="https://expanse.sh">Expanse</a> (YC Spring 26). We predict exactly what an AI workload needs before it runs, so teams get as much as twice the work from the same hardware.</p>
+  <p>I did a masters in informatics at the University of Edinburgh (first class and the class prize).</p>
+</section>
 
-                var subject = "Slightly concerned by my GPU utilization";
-                var body = "Hi Ismaeel,\n\nI saw Expanse and felt personally attacked by the idea of my GPUs sitting idle.\n\nIf you're up for it, I'd love to hear what you're building (and what the best way to follow along is).\n\nCheers,\n";
+<section>
+  <h2>About me</h2>
+  <p>I work on ML for HPC, basically making large scale compute less painful to use and a lot faster. I write Go, C++, Java, Python and C.</p>
+  <p>I don't like web development, as you can probably tell from this website :) I make other stuff on my <a href="https://www.github.com/ismaeelbashir03">Github</a>.</p>
+</section>
 
-                window.location.href = 'mailto:' + email +
-                    '?subject=' + encodeURIComponent(subject) +
-                    '&body=' + encodeURIComponent(body);
-            }
-        </script>
-    </body>
+<section>
+  <h2>Recent thoughts</h2>
+  <ul>
+<!-- lately:start (blog posts are filled in by scripts/update_lately.py; add other things by hand with data-date) -->
+    <li data-blog data-date="2026-12-07">Dec 2026: <a href="https://expanse.sh/blog/counting-the-retry">1% of 10 PB is 100 TB</a></li>
+    <li data-blog data-date="2026-11-29">Nov 2026: <a href="https://expanse.sh/blog/princeton-gpu-cluster">Why Princeton&#x27;s GPU cluster sat idle while jobs queued for days</a></li>
+    <li data-blog data-date="2026-10-27">Oct 2026: <a href="https://expanse.sh/blog/measured-on-a-national-supercomputer">Built and measured on a national supercomputer</a></li>
+    <li data-blog data-date="2026-09-16">Sep 2026: <a href="https://expanse.sh/blog/expanse-raises-5-3m-seed">Why we started Expanse, and our $5.3M seed</a></li>
+    <li data-blog data-date="2026-06-02">Jun 2026: <a href="https://expanse.sh/blog/frontier-models-guess-at-compute">Frontier models guess at compute</a></li>
+    <li data-blog data-date="2026-02-28">Feb 2026: <a href="https://expanse.sh/blog/its-2026-and-were-still-writing-slurm-scripts-by-hand">It&#x27;s 2026 and We&#x27;re Still Writing SLURM Scripts by Hand</a></li>
+<!-- lately:end -->
+  </ul>
+</section>
+
+<section>
+  <h2>Links</h2>
+  <ul>
+    <li><a href="cv.pdf" download>CV</a></li>
+    <li><a href="https://expanse.sh">Expanse</a></li>
+    <li><a href="https://expanse.sh/blog">Blog</a></li>
+    <li><a href="https://www.linkedin.com/in/ismaeel-bashir">LinkedIn</a></li>
+    <li><a href="https://www.github.com/ismaeelbashir03">Github</a></li>
+  </ul>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p>My email: <span id="email"></span></p>
+  <button onclick="sendEmail()">Email me</button>
+  <p>For anything Expanse related: <span id="expanse-email"></span></p>
+</section>
+
+<footer>
+  <p>&copy; 2026 Ismaeel Bashir</p>
+</footer>
+
+<script>
+  // emails are put together here to keep scrapers off them
+  function address(user, domain) { return user + '@' + domain; }
+  function link(id, email) {
+    var a = document.createElement('a');
+    a.href = 'mailto:' + email;
+    a.textContent = email;
+    document.getElementById(id).appendChild(a);
+  }
+  link('email', address('ismaeelbashir2003', 'gmail.com'));
+  link('expanse-email', address('ismaeel', 'expanse.sh'));
+
+  function sendEmail() {
+    var subject = "Slightly concerned by my GPU utilization";
+    var body = "Hi Ismaeel,\n\nI saw Expanse and felt personally attacked by the idea of my GPUs sitting idle.\n\nIf you're up for it, I'd love to hear what you're building (and what the best way to follow along is).\n\nCheers,\n";
+    window.location.href = 'mailto:' + address('ismaeelbashir2003', 'gmail.com') +
+      '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  }
+</script>
+</body>
 </html>
